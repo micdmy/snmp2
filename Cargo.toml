@@ -1,6 +1,6 @@
 [package]
 name = "snmp2"
-version = "0.6.1"
+version = "0.6.2"
 edition = "2024"
 description = "SNMP v1/v2/v3 sync/async client library with traps and MIB support"
 authors = ["Serhij S. <div@altertech.com>"]
@@ -34,7 +34,7 @@ cfb-mode = { version = "0.8", optional = true }
 rand = { version = "0.9", optional = true }
 
 [dev-dependencies]
-tokio = { version = "1" }
+tokio = { version = "1", features = ["rt", "macros", "time"] }
 
 [features]
 default = ["tokio", "crypto-rust"]
